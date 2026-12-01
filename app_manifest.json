@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionCode": 107,
-  "versionName": "2.4.7",
-  "publishedAt": "2026-11-06T19:48:07+09:00",
+  "versionCode": 108,
+  "versionName": "2.4.8",
+  "publishedAt": "2026-12-01T12:36:12+09:00",
   "apkUrl": "https://github.com/Garim12/daejeon-transport-alarm-release/releases/latest/download/daejeon-transport-alarm.apk",
-  "sha256": "c52eace627894a6e7b638dfc60be0d80ef48f60948f0ebd6bdd57fc99fad85ce",
-  "apkSizeBytes": 94876808,
+  "sha256": "3a7ee8e89ae832785f6e00490476f830298928e4f65d21ee0cb61dbeb0bda0bd",
+  "apkSizeBytes": 95450539,
   "mandatory": false,
   "changes": [
-    "배차가 바뀌었을 때 알람 정리, 최신 배차 데이터 내장, 교대 정류장 기억 등 여러 가지를 다듬고 안정성을 높였습니다."
+    "근무표 메뉴에 기사 여유 현황, 연차 쓰기 좋은 날, 근무표 공유를 넣었습니다.",
+    "예상 급여에 공제와 실수령 예상을 더하고, 알람 시간을 직접 정할 수 있게 했습니다.",
+    "앱 안 업데이트가 끊겨도 이어서 받고, 화면 글과 달력을 보기 좋게 다듬었습니다."
   ]
 }
